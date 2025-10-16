@@ -1,0 +1,85 @@
+
+
+body{
+font-family: Arial,sans-serif;
+background-color: gray;
+margin: 0;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.weatherForm{
+    margin: 20px;
+}
+
+.cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid rgb(121, 110, 110);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+
+button[type = "submit"]{
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(121, 110, 110);
+    color: white;
+    cursor: pointer;
+}
+
+button[type = "submit"]:hover{
+    background-color: rgb(61, 58, 58);
+}
+
+.card {
+    background: linear-gradient(180deg, rgb(54, 54, 147), rgb(113, 100, 77));
+    padding: 50px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    font-size:3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+
+}
+p{
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+.cityDisplay, .tempDisplay{
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+    color: black;
+}
+
+.humidityDisplay {
+    font-weight: bold;
+    margin-bottom: 25px;
+
+}
+.descDisplay{
+    font-style: italic;
+    font-weight: bold;
+    font-size:2rem;
+}
+
+.weatherEmoji{
+    margin: o;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color:rgb(61, 58, 58);
+}
